@@ -1,0 +1,139 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background: radial-gradient(circle, rgb(15, 37, 58), rgb(27, 27, 58), rgb(21, 3, 28), rgb(21, 3, 28));
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.sign-in-wrapper {
+  font-family:Fantasy, copperplate;
+  padding: 30px;
+  background: radial-gradient(circle, rgb(15, 37, 58), rgb(27, 27, 58), rgb(21, 3, 28), rgb(44, 6, 6));
+  animation: gradientPulse 4s ease-in-out infinite alternate;
+  border-radius: 20px;
+  color: black;
+  width: 480px;
+  height: 650px;
+  justify-items: center;
+}
+
+@keyframes gradientPulse {
+  from {
+    background-size: 100% 100%;
+  }
+  to {
+    background-size: 300% 300%;
+  }
+}
+
+.sign-in-h1 {
+  color: whitesmoke;
+  display: inline-block;
+  animation: pulseText 3.5s ease infinite;
+}
+
+@keyframes pulseText {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.input-wrapper {
+  background-color:#cfa9a90d;
+  font-family:'Times New Roman', Times, serif;
+  color:rgb(214, 209, 209);
+  border-color: black;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 5px;
+  flex-direction: column;
+  display: flex;
+  width: 400px;
+  height: 570px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.username-input,
+.email-input,
+.password-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+
+.input {
+  height: 40px;
+  border-radius: 30px;
+  border: none;
+  padding-left: 10px;
+  color: white;
+  transition: 0.7s;
+  background-color: #cfa9a90d;
+}
+
+.input::placeholder {
+  color: white;
+}
+
+.input:focus {
+  outline: none;
+  transform: scale(1.064)
+}
+
+.sign-in-button {
+  height: 50px;
+  background: linear-gradient(270deg, rgb(54, 109, 165), rgb(14, 14, 226), rgb(98, 14, 133), rgb(133, 17, 17));
+  background-size: 800% 800%;
+  animation: gradientShift 2.8s ease-in-out infinite alternate;
+  transform: scale(1);
+  transition: transform 0.7s ease;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  color: white;
+  font-family: Arial Black;
+  font-size: 75%;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.sign-in-button:hover {
+  transform: scale(1.04);
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
